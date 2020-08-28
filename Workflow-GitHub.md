@@ -10,9 +10,9 @@ Les branches features sont destinées à recevoir les commits successifs relatif
 
 ## Quelques ajouts : hotfix et release
 
-Le premier ajout dans ce workflow à considérer est la notion de hotfix. Si un bug est découvert alors que le code a déjà atteint master, on n'attend pas de repasser par toutes les étapes standard, on créé une branche hotfix pour ce bug à partir de master, on corrige le bug, puis on intègre directement à master et develop.
+Le premier ajout dans ce workflow à considérer est la notion de hotfix. Si un bug est découvert alors que le code a déjà atteint master, on n'attend pas de repasser par toutes les étapes standards, on créé une branche hotfix pour ce bug à partir de master, on corrige le bug, puis on intègre directement à master et develop.
 
-Ensuite dans ce process il y a une certaine protection de master puisqu'une modification doit passer par develop avant d'atteindre master. Cependant la branche develop évolue parfois un peu vite et ne parait pas assez stabilisé pour être envoyée sur master. On peut alors définir une branche qui vient se caler entre develop et master, qui freeze les fonctionnalités et n'intègre que les bug fix de develop.
+Ensuite dans ce process il y a une certaine protection de master puisqu'une modification doit passer par develop avant d'atteindre master. Cependant la branche develop évolue parfois un peu vite et ne parait pas assez stabilisée pour être envoyée sur master. On peut alors définir une branche qui vient se caler entre develop et master, qui freeze les fonctionnalités et n'intègre que les bug fix de develop.
 
 **Commentaire (MV)** Pour un projet sur une semaine, une branche release me parait un peu overkill, mais pourquoi pas en faire une à l'approche de la deadline, ça fait une petite sécurité supplémentaire.
 
@@ -29,6 +29,8 @@ On crée une branche develop qu'on push sur github (le `-b` signifie nouvelle br
 git checkout -b develop
 git push -u origin develop
 ```
+
+Comme pour la branche master on ajoute une intégration heroku, sur un second site.
 
 ### workflow classique
 
