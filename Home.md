@@ -1,6 +1,6 @@
 Welcome to the kitten-project wiki!
 
-Nos deux heroku à bookmarquer :)
+Nos deux heroku :
 
 
 https://develop-hello-kitten.herokuapp.com/ (develop)
