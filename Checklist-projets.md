@@ -1,5 +1,7 @@
 # Checklist pour les projets finaux
 
+## Indications Roman 2 septembre
+
 **Mobile first** Attention à comment on présente le projet pour le jury. Etre clair si on veut du mobile first. Le responsive n'est pas forcément testé sinon.
 
 **Anglais** Eliminatoire dans le code et commentaires. Le plus possible autour également.
@@ -14,6 +16,6 @@
 
 **Nom des classes CSS** Pour le SEO (référencement) c'est mieux de garder les classes bootstrap et pas des class custom. Si classes custom c'est sympa d'utiliser BEM.
 
-**Langages à la mode" JSX, PUG.
+**Langages à la mode** JSX, PUG.
 
 **Admin** Utiliser la gem administrate !
