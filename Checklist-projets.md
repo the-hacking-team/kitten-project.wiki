@@ -2,6 +2,8 @@
 
 ## Indications Roman 2 septembre
 
+**Suivre les recommandations** Fin de première semaine => retour de Félix avec conseils => il faut les suivre !
+
 **Mobile first** Attention à comment on présente le projet pour le jury. Etre clair si on veut du mobile first. Le responsive n'est pas forcément testé sinon.
 
 **Anglais** Eliminatoire dans le code et commentaires. Le plus possible autour également.
